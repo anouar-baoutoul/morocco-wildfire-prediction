@@ -1,0 +1,36 @@
+{
+  "modele": "LogisticRegression",
+  "seuil_f1_validation_2024": 0.3084232323161303,
+  "annees_train": "2018-2023",
+  "annee_validation": 2024,
+  "annee_test": 2025,
+  "selection": "average_precision sur validation 2024 après réglage sur les fenêtres 2022 et 2023",
+  "variables_entree_brutes": [
+    "lat_c",
+    "lon_c",
+    "acq_date",
+    "temperature_2m_max",
+    "precipitation_sum",
+    "wind_speed_10m_max",
+    "humidite_moy"
+  ],
+  "limites": [
+    "La météo décrit la journée associée à l'étiquette : expérience rétrospective, pas alerte avant feu.",
+    "Les exemples feu=0 et le caractère forestier des détections restent à documenter.",
+    "Les lieux du test peuvent aussi apparaître dans l'entraînement.",
+    "Le seuil optimise le F1 sur 2024 et les probabilités ne sont pas calibrées sur le risque réel."
+  ],
+  "test_2025": {
+    "roc_auc": 0.5865161039028003,
+    "average_precision": 0.41205142333622513,
+    "balanced_accuracy": 0.5618110035961423,
+    "precision": 0.3877338877338877,
+    "rappel": 0.8467650397275823,
+    "f1": 0.5319073083778966,
+    "seuil": 0.3084232323161303,
+    "modele": "LogisticRegression",
+    "baseline_average_precision": 0.35099601593625496,
+    "nombre_test": 2510,
+    "annee_test": 2025
+  }
+}

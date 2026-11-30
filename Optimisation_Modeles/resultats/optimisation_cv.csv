@@ -1,0 +1,5 @@
+﻿modele,average_precision_cv,parametres
+LogisticRegression,0.4471565199809911,"{""modele__C"": 0.1, ""modele__class_weight"": null}"
+RandomForest,0.43458291552873757,"{""modele__class_weight"": ""balanced_subsample"", ""modele__max_depth"": 12, ""modele__max_features"": ""sqrt"", ""modele__min_samples_leaf"": 2}"
+XGBoost,0.4374722255372677,"{""modele__colsample_bytree"": 0.8, ""modele__learning_rate"": 0.05, ""modele__max_depth"": 3, ""modele__min_child_weight"": 3, ""modele__n_estimators"": 150, ""modele__subsample"": 0.8}"
+SVM,0.4452986312323437,"{""modele__C"": 0.1, ""modele__class_weight"": ""balanced""}"

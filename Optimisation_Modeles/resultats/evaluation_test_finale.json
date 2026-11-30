@@ -1,0 +1,13 @@
+{
+  "roc_auc": 0.5865161039028003,
+  "average_precision": 0.41205142333622513,
+  "balanced_accuracy": 0.5618110035961423,
+  "precision": 0.3877338877338877,
+  "rappel": 0.8467650397275823,
+  "f1": 0.5319073083778966,
+  "seuil": 0.3084232323161303,
+  "modele": "LogisticRegression",
+  "baseline_average_precision": 0.35099601593625496,
+  "nombre_test": 2510,
+  "annee_test": 2025
+}
