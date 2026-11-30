@@ -1,5 +1,5 @@
 {
-  "source": "C:\\Users\\anoir\\Desktop\\morocco-wildfire-prediction\\Analyse_et_Modelisation\\data\\dataset_feux_meteo_complete.csv",
+  "source": "C:\\Users\\ANOUAR-X\\Desktop\\PROJET 4IIR\\morocco-wildfire-prediction\\Analyse_et_Modelisation\\data\\dataset_feux_meteo_complete.csv",
   "sha256_source": "d9da9116b268b7c891a92c33cf7837e3bf91be3a087346bf86753bbe5474db7c",
   "lignes_source": 22788,
   "lignes_nettoyees": 22788,
@@ -107,9 +107,9 @@
     "transform d'une entrée future avec NaN : paramètres inchangés"
   ],
   "versions": {
-    "python": "3.13.14",
+    "python": "3.14.3",
     "numpy": "2.5.4",
-    "pandas": "3.1.0",
+    "pandas": "3.0.6",
     "sklearn": "1.9.1",
     "matplotlib": "3.11.2",
     "joblib": "1.6.0"
