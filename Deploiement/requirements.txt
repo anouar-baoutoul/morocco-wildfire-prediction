@@ -1,1 +1,6 @@
 streamlit>=1.45
+joblib
+matplotlib
+numpy
+pandas
+scikit-learn
